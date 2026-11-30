@@ -1,0 +1,122 @@
+body {
+    background-color: #10182b;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #080e1c;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: skyblue;
+}
+
+#home {
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
+
+h1 {
+    color: skyblue;
+    font-size: 42px;
+}
+
+.rocket {
+    font-size: 90px;
+    animation: moveRocket 3s infinite;
+}
+
+.astronaut {
+    font-size: 55px;
+    animation: float 2s infinite alternate;
+}
+
+@keyframes moveRocket {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-25px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+.about {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.explore {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #080e1c;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    #home {
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .rocket {
+        margin-top: 30px;
+        font-size: 70px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .nav-link {
+        margin-left: 5px;
+    }
+}
+
